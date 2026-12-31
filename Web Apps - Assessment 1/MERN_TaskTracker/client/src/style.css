@@ -1,0 +1,182 @@
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #25213a;
+  background: #f5f2eb;
+  --accent: #523a86;
+  --border: #ded8e7;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+
+/* CSS for the progress-bar */
+.progress-container {
+  margin-top: 25px;
+  padding: 20px;
+  background: #3c397a;
+  border-radius: 6px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-width: bold;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4caf50;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* subtask/objective style */
+.objectives-field {
+  margin-top: 10px;
+}
+
+.objectives-input {
+  display: flex;
+  gap: 10px;
+}
+
+.objectives-input input {
+  flex: 1;
+}
+
+.objectives-field ul {
+  margin-top: 10px;
+}
+
+.objectives-field li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.objectives {
+  margin-top: 12px;
+}
+
+.objectives label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+  margin: 6px 0;
+}
+
+.objectives input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+/* objective task progress bar */
+.objective-progress {
+  margin: 12px 0;
+  max-width: 400px;
+}
+
+.objective-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+  color: #59516b;
+}
+
+.objective-bar {
+  width: 100%;
+  height: 7px;
+  background: #5e6260;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.objective-fill {
+  height: 100%;
+  background: #68cf6f;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.shell { width: min(920px, calc(100% - 32px)); margin: 48px auto 64px; }
+
+.hero {
+  background: #292044;
+  color: #fff;
+  border-radius: 24px;
+  padding: clamp(24px, 6vw, 56px);
+}
+
+.eyebrow { color: #e6d6ff; font-size: .75rem; letter-spacing: .15em; }
+h1 { font: 700 clamp(2.6rem, 8vw, 5rem)/1.05 Georgia, serif; margin: 0; }
+h2, h3, p { margin: 0; }
+.hero p { margin: 12px 0; }
+.panel, .book { background: #fff; border: 1px solid var(--border); }
+#objectives-gap { margin-bottom:5px; }
+#deadline-gap { margin-top:4px; }
+#taskstatus-gap { margin-bottom:5px; }
+#subtasks-text { margin-top:18px; margin-bottom:20px; }
+#subtasks-here { margin-top:-20px;margin-bottom:5px; }
+#objective-space { margin:0px 4px; }
+
+.panel { border-radius: 18px; margin: 22px 0 32px; padding: 22px; }
+form { display: flex; flex-direction: column; gap: 12px; margin: 14px 0 0; }
+label { display: grid; gap: 5px; font-weight: 600; min-width: 0; }
+
+input, button {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  min-height: 44px;
+  padding: 8px 12px;
+}
+
+textarea {
+  font: inherit;
+  width: 100%;
+  min-height: 100px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  resize: vertical;
+}
+
+input { width: 100%; }
+button { background: #fff; color: var(--accent); cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: .6; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #8b56dc; outline-offset: 3px; }
+.primary { background: var(--accent); color: white; border-color: var(--accent); }
+.notice, .shelf-heading p, .details p { color: #59516b; font-size: .9rem; }
+.notice { margin-top: 12px; }
+.shelf-heading, .book { display: flex; justify-content: space-between; gap: 12px; }
+.shelf-heading { align-items: baseline; }
+ul { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+.book { align-items: center; padding: 16px; border-radius: 14px; }
+.details { min-width: 0; overflow-wrap: anywhere; }
+.details h3 { margin-top: 5px; font-family: Georgia, serif; font-size: 1.25rem; }
+.badge { background: #ede6fa; color: #4b3379; font-size: .8rem; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 20px; }
+.done { background: #e1f2e9; color: #17583d; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; flex-shrink: 0; }
+.empty { padding: 18px 0; }
+
+@media (max-width: 650px) {
+  .shell { margin-top: 20px; }
+  form { grid-template-columns: 1fr; }
+  .book { align-items: flex-start; flex-direction: column; }
+  .actions { flex-shrink: 1; }
+}

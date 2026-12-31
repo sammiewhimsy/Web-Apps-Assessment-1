@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styledat.css">
+    <title>Tasks Progress Tracker</title>
+</head>
+<!-- hi it's Sam here sorry i'm bad at this -->
+<!-- feel free to make changes......... yes.... -->
+
+<body>
+    <!-- yoohoo dito ang header -->
+    <header class="headerdat">
+        <h1 style="font-family: Verdana;">Tasks Progress Tracker</h1>
+        <p style="margin-top: -10px; color: #aaa2c7">Track your tasks and see how much progress you make!</p>
+    </header>
+    
+    <section class="addingtasks" style="margin: 15px 0;">
+        <p style="font-weight: bold; font-size: 20px;">Add your tasks!</p>
+        <label>Tasks here!
+            <div class="flexdat">
+                <!-- div class to have the input thing and button together to use flex display (putting them tgt) -->
+                <input placeholder="e.g. Complete my part of my group assessment." style="flex: 1;" maxlength="150">
+                <button class="buttoncolorchange" style="flex: 0.2;">Add task</button>
+            </div>
+        </label>
+        <div style="display: flex;">
+            <label>Side-tasks here!
+                <div class="flexdat">
+                    <input placeholder="e.g. Finish the Front End." style="flex: 1;" maxlength="150">
+                    <button class="buttoncolorchange" style="flex: 0.4; padding: 0 20px;">Add task</button>
+                </div>
+            </label>
+            <label style="margin-left: 5px;">Side-task notes!
+                <div class="flexdat">
+                    <input placeholder="e.g. Finish by Tuesday!" style="flex: 1;" maxlength="300">
+                    <button class="buttoncolorchange" style="flex: 0.4; padding: 0 20px;">Add note</button>
+                    <button class="buttoncolorchange" style="padding: 0 30px; margin-left: 8px;">Next task!</button>
+                </div>
+            </label>
+        </div>
+    </section>
+
+    <section style="margin-top: 30px;">
+        <div style="display: flex;">
+            <p style="font-weight: bold; font-size: 20px;">Your tasks</p>
+            <p style="margin-left: auto; margin-top: 23px;">0 finished · 0 total</p>
+        </div>
+        <!-- sample task below -->
+        <div class="tasktrackinghere">
+            <!-- idk if i will keep the div -->
+            <p class="taskname">Complete my part of my group assessment.</p>
+            <progress value="50" max="100"></progress>
+            <div class="holysidetask">
+                <button class="completetaskbutton"></button>
+                <p class="sidetaskhere">Finish the front end.</p>
+            </div>
+            <blockquote>
+                <p class="sidetasknotes">Finish by Tuesday!</p>
+            </blockquote>
+            <div class="completeordelete">
+                <button>Mark as Finished</button>
+                <button>Delete</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
